@@ -1,0 +1,24 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Secrets & Environment
+.env*
+!.env.example
+*.pem
+*.key
+
+# Dependencies & Build outputs
+node_modules/
+build/
+dist/
+coverage/
+
+# OS & Editor files
+.DS_Store
+*.log
+.vscode/
+.idea/
+.vercel/
+.vercel
+.env*.local
+
+# Local bot state, including private chat identifiers
+data/

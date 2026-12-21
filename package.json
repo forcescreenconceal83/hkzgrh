@@ -1,0 +1,44 @@
+{
+  "name": "telegram-bsc-buy-sell-bot",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Lukecele",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lukecele/Telegram-bsc-buy-sell-bot.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "echo '\u2b50 Support DEX Swap Tracker: Star us on GitHub -> https://github.com/arbincept/Telegram-bsc-buy-sell-bot' && tsx server.ts",
+    "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",
+    "test": "tsx --test tests/*.test.ts",
+    "start": "node dist/server.cjs",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit",
+    "postinstall": "node -e \"console.log('\u001b[36m\n\u2b50 Thank you for using DEX Swap Tracker! Please star it on GitHub: https://github.com/arbincept/Telegram-bsc-buy-sell-bot\u001b[0m\n')\" || true"
+  },
+  "dependencies": {
+    "@google/genai": "^1.29.0",
+    "@tailwindcss/vite": "^4.1.14",
+    "@vitejs/plugin-react": "^5.0.4",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.16.0",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^6.2.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.1.14",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.3"
+  }
+}
